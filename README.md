@@ -320,6 +320,6 @@ Akash Priyadarshi, self-taught developer & open-source builder from Patna, Bihar
 
 ## Social
 
-[X / Twitter](https://x.com/Akash__ydv001) · [Threads](https://threads.net/@akash.priyadarshii) · [Instagram](https://instagram.com/akash.priyadarshii) · [Reddit](https://reddit.com/user/akashpriyadarshii)
+[X / Twitter](https://x.com/Akash__ydv001) · [Threads](https://threads.net/@akash.priyadarshii) · [Instagram](https://instagram.com/akash.priyadarshii)
 
 *Rust CLI for GitHub: auth, api, repo, pr, issue, release, gist, status. Built in Rust with zero bloat.*
